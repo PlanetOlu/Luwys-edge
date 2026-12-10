@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#15233c">
+<title>Luwy’s Edge | Final Post Planner</title>
+<meta name="description" content="The owner review for the Luwy’s Edge feed, captions and full-size downloads.">
+<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="mark" href="#feed"><img src="assets/logo.png" alt=""><span>LUWY’S EDGE <small>CONTENT STUDIO</small></span></a><span class="status">Final draft · Not scheduled</span></div></header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="title">
+    <div><p class="kicker">DECEMBER CONTENT / OWNER REVIEW</p><h1 id="title">The Set Edit<span>.</span></h1><p class="subtitle">Preview the feed, then open any post for its caption and full-size artwork.</p></div>
+    <div class="pal" aria-label="Brand colours: ink blue, pastel blue, lavender, bright white and soft orange"><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+  <nav class="views" aria-label="Review views"><a data-view="feed" href="#feed">Feed preview</a><a data-view="planner" href="#planner">Post planner</a><a data-view="options" href="#options">After Week 4 <span>22</span></a><a data-view="brand" href="#brand">Brand guide</a></nav>
+  <div class="business-strip" aria-label="Luwy’s Edge booking details"><div><strong>Book at Luwy’s Edge</strong><span>UNILAG, Lagos</span></div><div class="contact-actions"><a href="tel:+2349072200606">Call 0907 220 0606</a><a class="second" href="https://wa.me/2349072200606">WhatsApp</a></div></div>
+  <section id="feed" class="view" aria-label="Feed preview">
+    <div class="feed-layout">
+      <div class="insta">
+        <div class="insta-top"><img src="assets/logo.png" alt="Luwy’s Edge logo"><div><strong>luwys.edge</strong><span>Proposed Instagram feed</span></div><span class="counter">16 posts</span></div>
+        <div class="iggrid" id="grid"></div>
+      </div>
+      <aside class="legend"><p class="kicker">READ THE GRID</p><h2>One feed. Four weeks.</h2><p>Dark navy and photo-led covers break up white space. Lavender and pastel blue carry the lighter rows. The grid shows the newest post first.</p>
+      <dl><div><dt class="dot blue"></dt><dd><b>Pastel blue</b> Single feed post</dd></div><div><dt class="dot lavender"></dt><dd><b>Lavender</b> Carousel</dd></div><div><dt class="dot navy"></dt><dd><b>Ink blue</b> Illustration</dd></div></dl>
+      <p class="quiet">Grid numbers are design IDs. The Post planner lists the exact order to post them.</p>
+      <a class="second" href="#planner">Open posting order</a></aside>
+    </div>
+  </section>
+  <section id="planner" class="view" aria-label="Post planner" hidden>
+    <div class="section-head"><div><p class="kicker">FIRST TO LAST</p><h2>Posting order</h2></div><a class="second" href="luwys-edge-captions.csv" download>Download all captions</a></div>
+    <div id="weeks"></div>
+  </section>
+  <section id="options" class="view" aria-label="Continuation plan" hidden>
+    <div class="section-head"><div><p class="kicker">22 POSTS / READY TO CONTINUE</p><h2>Weeks 5–10</h2></div><div class="continue-actions"><a class="primary" href="luwys-edge-weeks-5-to-10.pdf" download>Download the guide</a><a class="second" href="luwys-edge-weeks-5-to-10.csv" download>Continuation captions</a></div></div>
+    <div class="continuation-note"><b>When Week 4 is done, start with Week 5.</b><span>Post left to right, then move down to the next week. Colours describe the cover art so the lighter and darker posts stay mixed. If a post is delayed, pick up where you left off. Week 10 has two posts.</span></div>
+    <div class="continuation-tones" aria-label="Cover colour key"><span class="tone ink">Ink blue / dark</span><span class="tone blue">Pastel blue</span><span class="tone lavender">Lavender</span><span class="tone white">Bright neutral</span><span class="tone orange">Orange accent</span><span class="tone warm">Warm photo / pink</span></div>
+    <div id="extra"></div>
+  </section>
+  <section id="brand" class="view" aria-label="Brand guide" hidden>
+    <div class="section-head"><div><p class="kicker">DESIGN STANDARDS / CANVA HANDOFF</p><h2>Brand guide</h2></div><a class="primary" href="luwys-edge-brand-guide.pdf" download>Download brand guide PDF</a></div>
+    <div id="brand-content"></div>
+  </section>
+</main>
+<footer class="wrap foot">Luwy’s Edge <span>Owner review only · Nothing has been posted or scheduled.</span></footer>
+<dialog id="post-dialog" aria-labelledby="post-title"><div class="dialog-head"><div><p class="kicker" id="post-label"></p><h2 id="post-title"></h2></div><button type="button" id="close" aria-label="Close post">×</button></div>
+  <div class="dialog-inner">
+    <div class="studio-shot"><img id="slide-image" alt=""><div id="slides"></div></div>
+    <div class="details-col"><p class="caption-title">Caption</p><p id="caption"></p><p id="tags"></p>
+      <button type="button" class="second" id="copy">Copy caption</button><span id="copy-state" role="status"></span>
+      <div class="downloads"><a id="download" class="primary" download>Download full-size image</a>
+      <a id="carousel-download" class="second" download hidden>Download all slides</a>
+      <a id="alt-download" class="second" download hidden></a>
+      </div>
+      <details id="alternate-copy" hidden><summary>Caption for the undated cover</summary><p id="alt-caption"></p><button type="button" class="second" id="copy-alternate">Copy undated caption</button><span id="copy-alt-state" role="status"></span></details>
+      <p id="post-note" class="quiet"></p>
+    </div>
+  </div>
+</dialog>
+<script src="posts.js"></script><script src="brand-info.js"></script><script src="app.js"></script>
+</body>
+</html>
